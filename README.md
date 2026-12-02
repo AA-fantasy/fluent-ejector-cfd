@@ -1,4 +1,6 @@
 # fluent-ejector-cfd —— 蒸汽引射器 CFD 技能包
+[![DOI](https://zenodo.org/badge/1443048161.svg)](https://doi.org/10.5281/zenodo.24751849)
+
 
 > **分享版说明（请先读）**
 >
